@@ -1,2 +1,1 @@
-# 2025-p3a-mme-final-project-NikolaKufnerova
-2025-p3a-mme-final-project-NikolaKufnerova created by GitHub Classroom
+Odkaz na printables.com: <a href="https://www.printables.com/model/1567725-domecek">Domeček</a>
